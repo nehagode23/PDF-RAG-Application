@@ -1,3 +1,3 @@
-from .hello import hello
+from .ingest_pdf import ingest_pdf
 
-functions = [hello]
+functions = [ingest_pdf]
