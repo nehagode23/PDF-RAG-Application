@@ -1,0 +1,27 @@
+[project]
+name = "pdf-rag-application"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "nehagode23", email = "118003687+nehagode23@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.168.1",
+    "inngest>=0.5.20",
+    "llama-index-core>=0.14.26",
+    "llama-index-readers-file>=0.8.0",
+    "openai>=3.69.1",
+    "python-dotenv>=1.2.4",
+    "qdrant-client>=1.20.1",
+    "streamlit>=1.68.0",
+    "uvicorn>=0.57.0",
+]
+
+[project.scripts]
+pdf-rag-application = "pdf_rag_application:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
